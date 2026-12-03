@@ -2,5 +2,6 @@
   <Project Path="../ToodedInstaller/ToodedInstaller.vdproj" Type="Installer">
     <Build Solution="Release|*" />
   </Project>
+  <Project Path="../Tooded_EFCore.Tests/Tooded_EFCore.Tests.csproj" Id="8fbd1964-7122-45bb-af8d-f2042293dc40" />
   <Project Path="Tooded_EFCore.csproj" />
 </Solution>

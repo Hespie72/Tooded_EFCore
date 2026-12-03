@@ -117,4 +117,590 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="lblNimetus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 10</value>
+  </data>
+  <data name="txtNimetus.PlaceholderText" xml:space="preserve">
+    <value>Toote nimetus</value>
+  </data>
+  <data name="&gt;&gt;btnArve.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>7, 17</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="btnLisa.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 5</value>
+  </data>
+  <data name="valjad.Size" type="System.Drawing.Size, System.Drawing">
+    <value>324, 704</value>
+  </data>
+  <data name="&gt;&gt;btnKustuta.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblKategooria.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblKogus.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblNimetus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>96, 19</value>
+  </data>
+  <data name="&gt;&gt;valjad.Parent" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>Form2</value>
+  </data>
+  <data name="&gt;&gt;btnLisa.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtHind.Name" xml:space="preserve">
+    <value>txtHind</value>
+  </data>
+  <data name="&gt;&gt;lblNimetus.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblNimetus.Name" xml:space="preserve">
+    <value>lblNimetus</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="btnValiPilt.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="lblKogus.Text" xml:space="preserve">
+    <value>Kogus laos</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1180, 800</value>
+  </data>
+  <data name="btnArve.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 38</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="comboKategooria.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="dataGridViewTooted.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 78</value>
+  </data>
+  <data name="btnUuenda.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="txtNimetus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 25</value>
+  </data>
+  <data name="valjad.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="txtHind.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;btnValiPilt.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;dataGridViewTooted.Parent" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="lblHind.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 140</value>
+  </data>
+  <data name="&gt;&gt;txtNimetus.Name" xml:space="preserve">
+    <value>txtNimetus</value>
+  </data>
+  <data name="txtKogus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 25</value>
+  </data>
+  <data name="lblHind.Size" type="System.Drawing.Size, System.Drawing">
+    <value>58, 19</value>
+  </data>
+  <data name="&gt;&gt;lblKategooria.Name" xml:space="preserve">
+    <value>lblKategooria</value>
+  </data>
+  <data name="picturePilt.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 170</value>
+  </data>
+  <data name="btnValiPilt.Text" xml:space="preserve">
+    <value>Vali pilt</value>
+  </data>
+  <data name="&gt;&gt;lblHind.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="lblNimetus.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPealkiri.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 18</value>
+  </data>
+  <data name="&gt;&gt;txtHind.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="&gt;&gt;valjad.Name" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="btnArve.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="btnKustuta.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;comboKategooria.Name" xml:space="preserve">
+    <value>comboKategooria</value>
+  </data>
+  <data name="btnLisa.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="btnKustuta.Text" xml:space="preserve">
+    <value>Kustuta</value>
+  </data>
+  <data name="lblNimetus.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 10, 3, 5</value>
+  </data>
+  <data name="btnValiPilt.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 456</value>
+  </data>
+  <data name="valjad.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="lblPealkiri.Text" xml:space="preserve">
+    <value>Toodete haldus</value>
+  </data>
+  <data name="paigutus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1180, 800</value>
+  </data>
+  <data name="dataGridViewTooted.Size" type="System.Drawing.Size, System.Drawing">
+    <value>814, 704</value>
+  </data>
+  <data name="lblPealkiri.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="btnKustuta.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 38</value>
+  </data>
+  <data name="&gt;&gt;picturePilt.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblKogus.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="btnKustuta.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnArve.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 686</value>
+  </data>
+  <data name="&gt;&gt;button1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnUuenda.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 38</value>
+  </data>
+  <data name="&gt;&gt;comboKategooria.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="lblNimetus.Text" xml:space="preserve">
+    <value>Toote nimetus</value>
+  </data>
+  <data name="lblHind.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="button1.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnValiPilt.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="button1.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;comboKategooria.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="picturePilt.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 275</value>
+  </data>
+  <data name="comboKategooria.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;btnValiPilt.Name" xml:space="preserve">
+    <value>btnValiPilt</value>
+  </data>
+  <data name="paigutus.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="lblKogus.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="btnArve.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="&gt;&gt;lblPealkiri.Parent" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="&gt;&gt;txtKogus.Name" xml:space="preserve">
+    <value>txtKogus</value>
+  </data>
+  <data name="txtHind.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 167</value>
+  </data>
+  <data name="valjad.WrapContents" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;button1.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="lblPealkiri.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 19pt, style=Bold</value>
+  </data>
+  <data name="$this.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>980, 700</value>
+  </data>
+  <data name="lblNimetus.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;lblHind.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="lblPealkiri.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="button1.Text" xml:space="preserve">
+    <value>Kategooriad</value>
+  </data>
+  <data name="&gt;&gt;btnUuenda.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="&gt;&gt;dataGridViewTooted.Type" xml:space="preserve">
+    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="paigutus.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtKogus.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="&gt;&gt;valjad.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnLisa.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 502</value>
+  </data>
+  <data name="&gt;&gt;picturePilt.Name" xml:space="preserve">
+    <value>picturePilt</value>
+  </data>
+  <data name="picturePilt.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;btnArve.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="paigutus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="valjad.FlowDirection" type="System.Windows.Forms.FlowDirection, System.Windows.Forms">
+    <value>TopDown</value>
+  </data>
+  <data name="&gt;&gt;btnUuenda.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblHind.Name" xml:space="preserve">
+    <value>lblHind</value>
+  </data>
+  <data name="txtNimetus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 37</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Toodete haldus</value>
+  </data>
+  <data name="lblKategooria.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;lblKogus.Name" xml:space="preserve">
+    <value>lblKogus</value>
+  </data>
+  <data name="&gt;&gt;txtNimetus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="valjad.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;lblKogus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblPealkiri.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;paigutus.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnLisa.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 38</value>
+  </data>
+  <data name="&gt;&gt;btnValiPilt.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="valjad.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>15, 0, 5, 10</value>
+  </data>
+  <data name="&gt;&gt;lblNimetus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblKogus.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;btnLisa.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="btnLisa.Text" xml:space="preserve">
+    <value>Lisa</value>
+  </data>
+  <data name="button1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 640</value>
+  </data>
+  <data name="lblPealkiri.Size" type="System.Drawing.Size, System.Drawing">
+    <value>201, 36</value>
+  </data>
+  <data name="&gt;&gt;btnLisa.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="btnUuenda.Text" xml:space="preserve">
+    <value>Uuenda</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnKustuta.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 5</value>
+  </data>
+  <data name="&gt;&gt;btnKustuta.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;btnValiPilt.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="&gt;&gt;picturePilt.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="btnArve.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 5</value>
+  </data>
+  <data name="txtHind.PlaceholderText" xml:space="preserve">
+    <value>Hind €</value>
+  </data>
+  <data name="txtKogus.PlaceholderText" xml:space="preserve">
+    <value>Kogus</value>
+  </data>
+  <data name="paigutus.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>15, 15, 15, 15</value>
+  </data>
+  <data name="lblKategooria.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 205</value>
+  </data>
+  <data name="&gt;&gt;btnArve.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblKategooria.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="picturePilt.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 15, 3, 8</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 10pt</value>
+  </data>
+  <data name="btnValiPilt.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 5</value>
+  </data>
+  <data name="lblKogus.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 10, 3, 5</value>
+  </data>
+  <data name="txtKogus.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="paigutus.ColumnCount" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;btnArve.Name" xml:space="preserve">
+    <value>btnArve</value>
+  </data>
+  <data name="btnUuenda.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 5</value>
+  </data>
+  <data name="&gt;&gt;txtKogus.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;txtHind.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblKategooria.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 10, 3, 5</value>
+  </data>
+  <data name="paigutus.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="lblPealkiri" Row="0" RowSpan="1" Column="0" ColumnSpan="2" /&gt;&lt;Control Name="dataGridViewTooted" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="valjad" Row="1" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100,Absolute,330" /&gt;&lt;Rows Styles="Absolute,60,Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
+  </data>
+  <data name="btnUuenda.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="dataGridViewTooted.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="txtHind.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 25</value>
+  </data>
+  <data name="&gt;&gt;paigutus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblPealkiri.Name" xml:space="preserve">
+    <value>lblPealkiri</value>
+  </data>
+  <data name="lblKategooria.Text" xml:space="preserve">
+    <value>Kategooria</value>
+  </data>
+  <data name="&gt;&gt;txtNimetus.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;paigutus.Name" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="comboKategooria.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 25</value>
+  </data>
+  <data name="&gt;&gt;txtNimetus.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="&gt;&gt;btnUuenda.Name" xml:space="preserve">
+    <value>btnUuenda</value>
+  </data>
+  <data name="btnValiPilt.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 38</value>
+  </data>
+  <data name="&gt;&gt;button1.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="&gt;&gt;dataGridViewTooted.Name" xml:space="preserve">
+    <value>dataGridViewTooted</value>
+  </data>
+  <data name="&gt;&gt;btnKustuta.Name" xml:space="preserve">
+    <value>btnKustuta</value>
+  </data>
+  <data name="txtKogus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 102</value>
+  </data>
+  <data name="&gt;&gt;lblHind.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblKogus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 75</value>
+  </data>
+  <data name="btnArve.Text" xml:space="preserve">
+    <value>Lisa arvele</value>
+  </data>
+  <data name="lblPealkiri.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 16</value>
+  </data>
+  <data name="btnKustuta.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 594</value>
+  </data>
+  <data name="&gt;&gt;lblKategooria.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="lblKogus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 19</value>
+  </data>
+  <data name="&gt;&gt;lblNimetus.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="dataGridViewTooted.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnUuenda.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 548</value>
+  </data>
+  <data name="paigutus.RowCount" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblHind.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 10, 3, 5</value>
+  </data>
+  <data name="&gt;&gt;dataGridViewTooted.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnLisa.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="picturePilt.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="&gt;&gt;txtHind.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;valjad.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="txtNimetus.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="button1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 5</value>
+  </data>
+  <data name="valjad.Location" type="System.Drawing.Point, System.Drawing">
+    <value>838, 78</value>
+  </data>
+  <data name="&gt;&gt;btnUuenda.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="lblHind.Text" xml:space="preserve">
+    <value>Hind (€)</value>
+  </data>
+  <data name="comboKategooria.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 232</value>
+  </data>
+  <data name="&gt;&gt;comboKategooria.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblHind.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblKategooria.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 19</value>
+  </data>
+  <data name="&gt;&gt;txtKogus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;picturePilt.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="&gt;&gt;paigutus.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;button1.Name" xml:space="preserve">
+    <value>button1</value>
+  </data>
+  <data name="lblKategooria.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="dataGridViewTooted.ColumnHeadersHeight" type="System.Int32, mscorlib">
+    <value>40</value>
+  </data>
+  <data name="&gt;&gt;btnKustuta.Parent" xml:space="preserve">
+    <value>valjad</value>
+  </data>
+  <data name="&gt;&gt;btnLisa.Name" xml:space="preserve">
+    <value>btnLisa</value>
+  </data>
+  <data name="button1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 38</value>
+  </data>
+  <data name="&gt;&gt;lblPealkiri.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
 </root>

@@ -1,17 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
+  <!--
+    Microsoft ResX Schema
+
     Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
     associated with the data types.
-    
+
     Example:
-    
+
     ... ado.net/XML headers & schema ...
     <resheader name="resmimetype">text/microsoft-resx</resheader>
     <resheader name="version">2.0</resheader>
@@ -26,36 +26,36 @@
         <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
         <comment>This is a comment</comment>
     </data>
-                
-    There are any number of "resheader" rows that contain simple 
+
+    There are any number of "resheader" rows that contain simple
     name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
     mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
     extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
     read any of the formats listed below.
-    
+
     mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
             : and then encoded with base64 encoding.
-    
+
     mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
             : and then encoded with base64 encoding.
 
     mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
+    value   : The object must be serialized into a byte array
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
@@ -117,4 +117,440 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="&gt;&gt;btnAvaPdf.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="btnAvaPdf.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="nupud.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="btnPluss.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblKokku.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 14, 3, 3</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>ArveForm</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblToode.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;btnPluss.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnEemalda.Text" xml:space="preserve">
+    <value>Eemalda rida</value>
+  </data>
+  <data name="&gt;&gt;lblToode.Parent" xml:space="preserve">
+    <value>valik</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>950, 650</value>
+  </data>
+  <data name="listOstukorv.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;btnEemalda.Name" xml:space="preserve">
+    <value>btnEemalda</value>
+  </data>
+  <data name="listOstukorv.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 158</value>
+  </data>
+  <data name="btnMiinus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>48, 38</value>
+  </data>
+  <data name="btnSaadaEmail.Size" type="System.Drawing.Size, System.Drawing">
+    <value>155, 38</value>
+  </data>
+  <data name="&gt;&gt;btnLisaKorvi.Name" xml:space="preserve">
+    <value>btnLisaKorvi</value>
+  </data>
+  <data name="lblToode.Text" xml:space="preserve">
+    <value>Lisa tooteid poes toote kõrval oleva + nupuga.</value>
+  </data>
+  <data name="lblPealkiri.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 23</value>
+  </data>
+  <data name="btnPluss.Size" type="System.Drawing.Size, System.Drawing">
+    <value>48, 38</value>
+  </data>
+  <data name="&gt;&gt;btnMiinus.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblToode.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;listOstukorv.Name" xml:space="preserve">
+    <value>listOstukorv</value>
+  </data>
+  <data name="&gt;&gt;listOstukorv.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="paigutus.Size" type="System.Drawing.Size, System.Drawing">
+    <value>950, 650</value>
+  </data>
+  <data name="lblPealkiri.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;btnGenPDF.Parent" xml:space="preserve">
+    <value>nupud</value>
+  </data>
+  <data name="lblToode.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnAvaPdf.Text" xml:space="preserve">
+    <value>Ava PDF</value>
+  </data>
+  <data name="btnMiinus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="nupud.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="nupud.Size" type="System.Drawing.Size, System.Drawing">
+    <value>904, 59</value>
+  </data>
+  <data name="&gt;&gt;nupud.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;btnPluss.Name" xml:space="preserve">
+    <value>btnPluss</value>
+  </data>
+  <data name="lblKokku.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 529</value>
+  </data>
+  <data name="paigutus.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="&gt;&gt;lblPealkiri.Parent" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="&gt;&gt;nupud.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblKokku.Parent" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="lblPealkiri.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 19pt, style=Bold</value>
+  </data>
+  <data name="&gt;&gt;btnEemalda.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnPluss.Parent" xml:space="preserve">
+    <value>nupud</value>
+  </data>
+  <data name="lblPealkiri.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="btnEemalda.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="paigutus.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblPealkiri.Name" xml:space="preserve">
+    <value>lblPealkiri</value>
+  </data>
+  <data name="paigutus.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="nupud.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 568</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Ostukorv ja arve</value>
+  </data>
+  <data name="btnLisaKorvi.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 38</value>
+  </data>
+  <data name="&gt;&gt;lblToode.Name" xml:space="preserve">
+    <value>lblToode</value>
+  </data>
+  <data name="listOstukorv.ItemHeight" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="lblToode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>295, 19</value>
+  </data>
+  <data name="&gt;&gt;lblPealkiri.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;paigutus.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;btnSaadaEmail.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnLisaKorvi.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnAvaPdf.Size" type="System.Drawing.Size, System.Drawing">
+    <value>140, 38</value>
+  </data>
+  <data name="btnSaadaEmail.Text" xml:space="preserve">
+    <value>Saada e-postiga</value>
+  </data>
+  <data name="lblPealkiri.Text" xml:space="preserve">
+    <value>Ostukorv ja arve</value>
+  </data>
+  <data name="&gt;&gt;valik.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblKokku.Size" type="System.Drawing.Size, System.Drawing">
+    <value>88, 21</value>
+  </data>
+  <data name="btnLisaKorvi.Location" type="System.Drawing.Point, System.Drawing">
+    <value>311, 3</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnAvaPdf.Location" type="System.Drawing.Point, System.Drawing">
+    <value>418, 3</value>
+  </data>
+  <data name="&gt;&gt;nupud.Name" xml:space="preserve">
+    <value>nupud</value>
+  </data>
+  <data name="btnPluss.Text" xml:space="preserve">
+    <value>+</value>
+  </data>
+  <data name="btnGenPDF.Location" type="System.Drawing.Point, System.Drawing">
+    <value>262, 3</value>
+  </data>
+  <data name="paigutus.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>20, 20, 20, 20</value>
+  </data>
+  <data name="btnEemalda.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="listOstukorv.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="lblToode.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 10, 10, 3</value>
+  </data>
+  <data name="&gt;&gt;btnMiinus.Name" xml:space="preserve">
+    <value>btnMiinus</value>
+  </data>
+  <data name="&gt;&gt;btnGenPDF.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;valik.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSaadaEmail.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="listOstukorv.HorizontalScrollbar" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="paigutus.ColumnCount" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="lblToode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 10</value>
+  </data>
+  <data name="btnPluss.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;lblToode.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;nupud.Parent" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>7, 17</value>
+  </data>
+  <data name="paigutus.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="lblPealkiri" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="valik" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="listOstukorv" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="lblKokku" Row="3" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="nupud" Row="4" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Absolute,60,Absolute,75,Percent,100,Absolute,50,Absolute,65" /&gt;&lt;/TableLayoutSettings&gt;</value>
+  </data>
+  <data name="&gt;&gt;btnMiinus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnPluss.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblKokku.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblKokku.Text" xml:space="preserve">
+    <value>Kokku: 0 €</value>
+  </data>
+  <data name="btnLisaKorvi.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;btnSaadaEmail.Parent" xml:space="preserve">
+    <value>nupud</value>
+  </data>
+  <data name="valik.Location" type="System.Drawing.Point, System.Drawing">
+    <value>23, 83</value>
+  </data>
+  <data name="btnGenPDF.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;paigutus.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TableLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lblPealkiri.Size" type="System.Drawing.Size, System.Drawing">
+    <value>216, 36</value>
+  </data>
+  <data name="&gt;&gt;paigutus.Name" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="&gt;&gt;listOstukorv.Parent" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="&gt;&gt;lblKokku.Name" xml:space="preserve">
+    <value>lblKokku</value>
+  </data>
+  <data name="btnSaadaEmail.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="btnMiinus.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;lblKokku.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="btnGenPDF.Text" xml:space="preserve">
+    <value>Loo PDF</value>
+  </data>
+  <data name="lblKokku.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 12pt, style=Bold</value>
+  </data>
+  <data name="valik.Size" type="System.Drawing.Size, System.Drawing">
+    <value>904, 69</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 10pt</value>
+  </data>
+  <data name="&gt;&gt;btnLisaKorvi.Parent" xml:space="preserve">
+    <value>valik</value>
+  </data>
+  <data name="btnGenPDF.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnMiinus.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnGenPDF.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 38</value>
+  </data>
+  <data name="lblPealkiri.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 16</value>
+  </data>
+  <data name="&gt;&gt;btnAvaPdf.Name" xml:space="preserve">
+    <value>btnAvaPdf</value>
+  </data>
+  <data name="&gt;&gt;btnSaadaEmail.Name" xml:space="preserve">
+    <value>btnSaadaEmail</value>
+  </data>
+  <data name="$this.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>900, 580</value>
+  </data>
+  <data name="&gt;&gt;btnEemalda.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="btnSaadaEmail.Location" type="System.Drawing.Point, System.Drawing">
+    <value>564, 3</value>
+  </data>
+  <data name="&gt;&gt;btnMiinus.Parent" xml:space="preserve">
+    <value>nupud</value>
+  </data>
+  <data name="btnSaadaEmail.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnLisaKorvi.Text" xml:space="preserve">
+    <value>Ava pood</value>
+  </data>
+  <data name="&gt;&gt;btnEemalda.Parent" xml:space="preserve">
+    <value>nupud</value>
+  </data>
+  <data name="paigutus.RowCount" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="btnEemalda.Location" type="System.Drawing.Point, System.Drawing">
+    <value>111, 3</value>
+  </data>
+  <data name="btnAvaPdf.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;lblKokku.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="btnPluss.Location" type="System.Drawing.Point, System.Drawing">
+    <value>57, 3</value>
+  </data>
+  <data name="&gt;&gt;btnAvaPdf.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="listOstukorv.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="btnAvaPdf.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="valik.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;listOstukorv.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;valik.Parent" xml:space="preserve">
+    <value>paigutus</value>
+  </data>
+  <data name="&gt;&gt;btnAvaPdf.Parent" xml:space="preserve">
+    <value>nupud</value>
+  </data>
+  <data name="&gt;&gt;valik.Name" xml:space="preserve">
+    <value>valik</value>
+  </data>
+  <data name="&gt;&gt;btnLisaKorvi.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnLisaKorvi.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="lblKokku.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="&gt;&gt;btnGenPDF.Name" xml:space="preserve">
+    <value>btnGenPDF</value>
+  </data>
+  <data name="btnEemalda.Size" type="System.Drawing.Size, System.Drawing">
+    <value>145, 38</value>
+  </data>
+  <data name="listOstukorv.Size" type="System.Drawing.Size, System.Drawing">
+    <value>904, 354</value>
+  </data>
+  <data name="&gt;&gt;paigutus.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="btnMiinus.Text" xml:space="preserve">
+    <value>−</value>
+  </data>
+  <data name="&gt;&gt;btnGenPDF.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="valik.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="&gt;&gt;lblPealkiri.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
 </root>

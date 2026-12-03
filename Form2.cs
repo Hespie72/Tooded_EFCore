@@ -599,4 +599,9 @@ public partial class Form2 : Form
         AsendaPilt(null);
         base.OnFormClosed(e);
     }
+
+    private void lblPealkiri_Click(object sender, EventArgs e)
+    {
+
+    }
 }

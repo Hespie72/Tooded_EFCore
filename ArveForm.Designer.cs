@@ -19,6 +19,7 @@ namespace Tooded_EFCore
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ArveForm));
             paigutus = new TableLayoutPanel();
             lblPealkiri = new Label();
             valik = new FlowLayoutPanel();
@@ -33,227 +34,165 @@ namespace Tooded_EFCore
             btnGenPDF = new Button();
             btnAvaPdf = new Button();
             btnSaadaEmail = new Button();
-
             paigutus.SuspendLayout();
             valik.SuspendLayout();
             nupud.SuspendLayout();
             SuspendLayout();
-
+            // 
             // paigutus
+            // 
+            resources.ApplyResources(paigutus, "paigutus");
+            paigutus.Controls.Add(lblPealkiri, 0, 0);
+            paigutus.Controls.Add(valik, 0, 1);
+            paigutus.Controls.Add(listOstukorv, 0, 2);
+            paigutus.Controls.Add(lblKokku, 0, 3);
+            paigutus.Controls.Add(nupud, 0, 4);
             paigutus.Name = "paigutus";
-            paigutus.Dock = DockStyle.Fill;
-            paigutus.Padding = new Padding(20);
-            paigutus.ColumnCount = 1;
-            paigutus.RowCount = 5;
-            paigutus.ColumnStyles.Add(
-                new ColumnStyle(SizeType.Percent, 100F));
-            paigutus.RowStyles.Add(
-                new RowStyle(SizeType.Absolute, 60F));
-            paigutus.RowStyles.Add(
-                new RowStyle(SizeType.Absolute, 75F));
-            paigutus.RowStyles.Add(
-                new RowStyle(SizeType.Percent, 100F));
-            paigutus.RowStyles.Add(
-                new RowStyle(SizeType.Absolute, 50F));
-            paigutus.RowStyles.Add(
-                new RowStyle(SizeType.Absolute, 65F));
-
+            // 
             // lblPealkiri
-            lblPealkiri.Name = "lblPealkiri";
-            lblPealkiri.Text = "Ostukorv ja arve";
-            lblPealkiri.AutoSize = true;
+            // 
+            resources.ApplyResources(lblPealkiri, "lblPealkiri");
             lblPealkiri.BackColor = Color.Transparent;
-            lblPealkiri.Font = new Font(
-                "Segoe UI", 19F, FontStyle.Bold);
-            lblPealkiri.Margin = new Padding(3, 3, 3, 16);
-
+            lblPealkiri.Name = "lblPealkiri";
+            // 
             // valik
-            valik.Name = "valik";
-            valik.Dock = DockStyle.Fill;
-
-            // lblToode
-            lblToode.Name = "lblToode";
-            lblToode.Text =
-                "Lisa tooteid poes toote kõrval oleva + nupuga.";
-            lblToode.AutoSize = true;
-            lblToode.BackColor = Color.Transparent;
-            lblToode.Margin = new Padding(3, 10, 10, 3);
-
-            // btnLisaKorvi
-            btnLisaKorvi.Name = "btnLisaKorvi";
-            btnLisaKorvi.Text = "Ava pood";
-            btnLisaKorvi.Size = new Size(150, 38);
-            btnLisaKorvi.BackColor = Color.FromArgb(77, 130, 245);
-            btnLisaKorvi.ForeColor = Color.FromArgb(235, 239, 247);
-            btnLisaKorvi.FlatStyle = FlatStyle.Flat;
-            btnLisaKorvi.FlatAppearance.BorderColor =
-                Color.FromArgb(52, 63, 82);
-            btnLisaKorvi.FlatAppearance.MouseOverBackColor =
-                Color.FromArgb(48, 65, 94);
-            btnLisaKorvi.UseVisualStyleBackColor = false;
-            btnLisaKorvi.Cursor = Cursors.Hand;
-            btnLisaKorvi.TabIndex = 0;
-            btnLisaKorvi.Click += btnLisaKorvi_Click;
-
-            // listOstukorv
-            listOstukorv.Name = "listOstukorv";
-            listOstukorv.Dock = DockStyle.Fill;
-            listOstukorv.HorizontalScrollbar = true;
-            listOstukorv.IntegralHeight = false;
-            listOstukorv.BackColor = Color.FromArgb(29, 35, 47);
-            listOstukorv.ForeColor = Color.FromArgb(235, 239, 247);
-            listOstukorv.BorderStyle = BorderStyle.FixedSingle;
-            listOstukorv.TabIndex = 1;
-
-            // lblKokku
-            lblKokku.Name = "lblKokku";
-            lblKokku.Text = "Kokku: 0 €";
-            lblKokku.AutoSize = true;
-            lblKokku.BackColor = Color.Transparent;
-            lblKokku.Font = new Font(
-                "Segoe UI", 12F, FontStyle.Bold);
-            lblKokku.Margin = new Padding(3, 14, 3, 3);
-
-            // nupud
-            nupud.Name = "nupud";
-            nupud.Dock = DockStyle.Fill;
-
-            // btnMiinus
-            btnMiinus.Name = "btnMiinus";
-            btnMiinus.Text = "−";
-            btnMiinus.Size = new Size(48, 38);
-            btnMiinus.BackColor = Color.FromArgb(29, 35, 47);
-            btnMiinus.ForeColor = Color.FromArgb(235, 239, 247);
-            btnMiinus.FlatStyle = FlatStyle.Flat;
-            btnMiinus.FlatAppearance.BorderColor =
-                Color.FromArgb(52, 63, 82);
-            btnMiinus.FlatAppearance.MouseOverBackColor =
-                Color.FromArgb(48, 65, 94);
-            btnMiinus.UseVisualStyleBackColor = false;
-            btnMiinus.Cursor = Cursors.Hand;
-            btnMiinus.TabIndex = 2;
-            btnMiinus.Click += btnMiinus_Click;
-
-            // btnPluss
-            btnPluss.Name = "btnPluss";
-            btnPluss.Text = "+";
-            btnPluss.Size = new Size(48, 38);
-            btnPluss.BackColor = Color.FromArgb(29, 35, 47);
-            btnPluss.ForeColor = Color.FromArgb(235, 239, 247);
-            btnPluss.FlatStyle = FlatStyle.Flat;
-            btnPluss.FlatAppearance.BorderColor =
-                Color.FromArgb(52, 63, 82);
-            btnPluss.FlatAppearance.MouseOverBackColor =
-                Color.FromArgb(48, 65, 94);
-            btnPluss.UseVisualStyleBackColor = false;
-            btnPluss.Cursor = Cursors.Hand;
-            btnPluss.TabIndex = 3;
-            btnPluss.Click += btnPluss_Click;
-
-            // btnEemalda
-            btnEemalda.Name = "btnEemalda";
-            btnEemalda.Text = "Eemalda rida";
-            btnEemalda.Size = new Size(145, 38);
-            btnEemalda.BackColor = Color.FromArgb(29, 35, 47);
-            btnEemalda.ForeColor = Color.Salmon;
-            btnEemalda.FlatStyle = FlatStyle.Flat;
-            btnEemalda.FlatAppearance.BorderColor =
-                Color.FromArgb(52, 63, 82);
-            btnEemalda.FlatAppearance.MouseOverBackColor =
-                Color.FromArgb(48, 65, 94);
-            btnEemalda.UseVisualStyleBackColor = false;
-            btnEemalda.Cursor = Cursors.Hand;
-            btnEemalda.TabIndex = 4;
-            btnEemalda.Click += btnEemalda_Click;
-
-            // btnGenPDF
-            btnGenPDF.Name = "btnGenPDF";
-            btnGenPDF.Text = "Loo PDF";
-            btnGenPDF.Size = new Size(150, 38);
-            btnGenPDF.BackColor = Color.FromArgb(77, 130, 245);
-            btnGenPDF.ForeColor = Color.FromArgb(235, 239, 247);
-            btnGenPDF.FlatStyle = FlatStyle.Flat;
-            btnGenPDF.FlatAppearance.BorderColor =
-                Color.FromArgb(52, 63, 82);
-            btnGenPDF.FlatAppearance.MouseOverBackColor =
-                Color.FromArgb(48, 65, 94);
-            btnGenPDF.UseVisualStyleBackColor = false;
-            btnGenPDF.Cursor = Cursors.Hand;
-            btnGenPDF.TabIndex = 5;
-            btnGenPDF.Click += btnGenPDF_Click;
-
-            // btnAvaPdf
-            btnAvaPdf.Name = "btnAvaPdf";
-            btnAvaPdf.Text = "Ava PDF";
-            btnAvaPdf.Size = new Size(140, 38);
-            btnAvaPdf.Enabled = false;
-            btnAvaPdf.BackColor = Color.FromArgb(29, 35, 47);
-            btnAvaPdf.ForeColor = Color.FromArgb(235, 239, 247);
-            btnAvaPdf.FlatStyle = FlatStyle.Flat;
-            btnAvaPdf.FlatAppearance.BorderColor =
-                Color.FromArgb(52, 63, 82);
-            btnAvaPdf.FlatAppearance.MouseOverBackColor =
-                Color.FromArgb(48, 65, 94);
-            btnAvaPdf.UseVisualStyleBackColor = false;
-            btnAvaPdf.Cursor = Cursors.Hand;
-            btnAvaPdf.TabIndex = 6;
-            btnAvaPdf.Click += btnAvaPdf_Click;
-
-            // btnSaadaEmail
-            btnSaadaEmail.Name = "btnSaadaEmail";
-            btnSaadaEmail.Text = "Saada e-postiga";
-            btnSaadaEmail.Size = new Size(155, 38);
-            btnSaadaEmail.BackColor = Color.FromArgb(29, 35, 47);
-            btnSaadaEmail.ForeColor = Color.FromArgb(235, 239, 247);
-            btnSaadaEmail.FlatStyle = FlatStyle.Flat;
-            btnSaadaEmail.FlatAppearance.BorderColor =
-                Color.FromArgb(52, 63, 82);
-            btnSaadaEmail.FlatAppearance.MouseOverBackColor =
-                Color.FromArgb(48, 65, 94);
-            btnSaadaEmail.UseVisualStyleBackColor = false;
-            btnSaadaEmail.Cursor = Cursors.Hand;
-            btnSaadaEmail.TabIndex = 7;
-            btnSaadaEmail.Click += btnSaadaEmail_Click;
-
+            // 
+            resources.ApplyResources(valik, "valik");
             valik.Controls.Add(lblToode);
             valik.Controls.Add(btnLisaKorvi);
-
+            valik.Name = "valik";
+            // 
+            // lblToode
+            // 
+            resources.ApplyResources(lblToode, "lblToode");
+            lblToode.BackColor = Color.Transparent;
+            lblToode.Name = "lblToode";
+            // 
+            // btnLisaKorvi
+            // 
+            resources.ApplyResources(btnLisaKorvi, "btnLisaKorvi");
+            btnLisaKorvi.BackColor = Color.FromArgb(77, 130, 245);
+            btnLisaKorvi.Cursor = Cursors.Hand;
+            btnLisaKorvi.FlatAppearance.BorderColor = Color.FromArgb(52, 63, 82);
+            btnLisaKorvi.FlatAppearance.MouseOverBackColor = Color.FromArgb(48, 65, 94);
+            btnLisaKorvi.ForeColor = Color.FromArgb(235, 239, 247);
+            btnLisaKorvi.Name = "btnLisaKorvi";
+            btnLisaKorvi.UseVisualStyleBackColor = false;
+            btnLisaKorvi.Click += btnLisaKorvi_Click;
+            // 
+            // listOstukorv
+            // 
+            resources.ApplyResources(listOstukorv, "listOstukorv");
+            listOstukorv.BackColor = Color.FromArgb(29, 35, 47);
+            listOstukorv.BorderStyle = BorderStyle.FixedSingle;
+            listOstukorv.ForeColor = Color.FromArgb(235, 239, 247);
+            listOstukorv.Name = "listOstukorv";
+            // 
+            // lblKokku
+            // 
+            resources.ApplyResources(lblKokku, "lblKokku");
+            lblKokku.BackColor = Color.Transparent;
+            lblKokku.Name = "lblKokku";
+            // 
+            // nupud
+            // 
+            resources.ApplyResources(nupud, "nupud");
             nupud.Controls.Add(btnMiinus);
             nupud.Controls.Add(btnPluss);
             nupud.Controls.Add(btnEemalda);
             nupud.Controls.Add(btnGenPDF);
             nupud.Controls.Add(btnAvaPdf);
             nupud.Controls.Add(btnSaadaEmail);
-
-            paigutus.Controls.Add(lblPealkiri, 0, 0);
-            paigutus.Controls.Add(valik, 0, 1);
-            paigutus.Controls.Add(listOstukorv, 0, 2);
-            paigutus.Controls.Add(lblKokku, 0, 3);
-            paigutus.Controls.Add(nupud, 0, 4);
-
+            nupud.Name = "nupud";
+            // 
+            // btnMiinus
+            // 
+            resources.ApplyResources(btnMiinus, "btnMiinus");
+            btnMiinus.BackColor = Color.FromArgb(29, 35, 47);
+            btnMiinus.Cursor = Cursors.Hand;
+            btnMiinus.FlatAppearance.BorderColor = Color.FromArgb(52, 63, 82);
+            btnMiinus.FlatAppearance.MouseOverBackColor = Color.FromArgb(48, 65, 94);
+            btnMiinus.ForeColor = Color.FromArgb(235, 239, 247);
+            btnMiinus.Name = "btnMiinus";
+            btnMiinus.UseVisualStyleBackColor = false;
+            btnMiinus.Click += btnMiinus_Click;
+            // 
+            // btnPluss
+            // 
+            resources.ApplyResources(btnPluss, "btnPluss");
+            btnPluss.BackColor = Color.FromArgb(29, 35, 47);
+            btnPluss.Cursor = Cursors.Hand;
+            btnPluss.FlatAppearance.BorderColor = Color.FromArgb(52, 63, 82);
+            btnPluss.FlatAppearance.MouseOverBackColor = Color.FromArgb(48, 65, 94);
+            btnPluss.ForeColor = Color.FromArgb(235, 239, 247);
+            btnPluss.Name = "btnPluss";
+            btnPluss.UseVisualStyleBackColor = false;
+            btnPluss.Click += btnPluss_Click;
+            // 
+            // btnEemalda
+            // 
+            resources.ApplyResources(btnEemalda, "btnEemalda");
+            btnEemalda.BackColor = Color.FromArgb(29, 35, 47);
+            btnEemalda.Cursor = Cursors.Hand;
+            btnEemalda.FlatAppearance.BorderColor = Color.FromArgb(52, 63, 82);
+            btnEemalda.FlatAppearance.MouseOverBackColor = Color.FromArgb(48, 65, 94);
+            btnEemalda.ForeColor = Color.Salmon;
+            btnEemalda.Name = "btnEemalda";
+            btnEemalda.UseVisualStyleBackColor = false;
+            btnEemalda.Click += btnEemalda_Click;
+            // 
+            // btnGenPDF
+            // 
+            resources.ApplyResources(btnGenPDF, "btnGenPDF");
+            btnGenPDF.BackColor = Color.FromArgb(77, 130, 245);
+            btnGenPDF.Cursor = Cursors.Hand;
+            btnGenPDF.FlatAppearance.BorderColor = Color.FromArgb(52, 63, 82);
+            btnGenPDF.FlatAppearance.MouseOverBackColor = Color.FromArgb(48, 65, 94);
+            btnGenPDF.ForeColor = Color.FromArgb(235, 239, 247);
+            btnGenPDF.Name = "btnGenPDF";
+            btnGenPDF.UseVisualStyleBackColor = false;
+            btnGenPDF.Click += btnGenPDF_Click;
+            // 
+            // btnAvaPdf
+            // 
+            resources.ApplyResources(btnAvaPdf, "btnAvaPdf");
+            btnAvaPdf.BackColor = Color.FromArgb(29, 35, 47);
+            btnAvaPdf.Cursor = Cursors.Hand;
+            btnAvaPdf.FlatAppearance.BorderColor = Color.FromArgb(52, 63, 82);
+            btnAvaPdf.FlatAppearance.MouseOverBackColor = Color.FromArgb(48, 65, 94);
+            btnAvaPdf.ForeColor = Color.FromArgb(235, 239, 247);
+            btnAvaPdf.Name = "btnAvaPdf";
+            btnAvaPdf.UseVisualStyleBackColor = false;
+            btnAvaPdf.Click += btnAvaPdf_Click;
+            // 
+            // btnSaadaEmail
+            // 
+            resources.ApplyResources(btnSaadaEmail, "btnSaadaEmail");
+            btnSaadaEmail.BackColor = Color.FromArgb(29, 35, 47);
+            btnSaadaEmail.Cursor = Cursors.Hand;
+            btnSaadaEmail.FlatAppearance.BorderColor = Color.FromArgb(52, 63, 82);
+            btnSaadaEmail.FlatAppearance.MouseOverBackColor = Color.FromArgb(48, 65, 94);
+            btnSaadaEmail.ForeColor = Color.FromArgb(235, 239, 247);
+            btnSaadaEmail.Name = "btnSaadaEmail";
+            btnSaadaEmail.UseVisualStyleBackColor = false;
+            btnSaadaEmail.Click += btnSaadaEmail_Click;
+            // 
             // ArveForm
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            // 
+            resources.ApplyResources(this, "$this");
             AutoScaleMode = AutoScaleMode.Font;
-            Font = new Font("Segoe UI", 10F);
             BackColor = Color.FromArgb(18, 22, 30);
-            ForeColor = Color.FromArgb(235, 239, 247);
-            ClientSize = new Size(950, 650);
-            MinimumSize = new Size(900, 580);
             Controls.Add(paigutus);
-            FormBorderStyle = FormBorderStyle.Sizable;
-            MaximizeBox = true;
+            ForeColor = Color.FromArgb(235, 239, 247);
             MinimizeBox = false;
-            StartPosition = FormStartPosition.CenterScreen;
             Name = "ArveForm";
-            Text = "Ostukorv ja arve";
-            Load += ArveForm_Load;
             FormClosing += ArveForm_FormClosing;
-
+            Load += ArveForm_Load;
+            paigutus.ResumeLayout(false);
+            paigutus.PerformLayout();
             valik.ResumeLayout(false);
             valik.PerformLayout();
             nupud.ResumeLayout(false);
-            paigutus.ResumeLayout(false);
-            paigutus.PerformLayout();
             ResumeLayout(false);
         }
 
