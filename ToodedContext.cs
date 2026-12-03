@@ -16,6 +16,8 @@ namespace Tooded_EFCore
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
+            if (optionsBuilder.IsConfigured)
+                return;
             optionsBuilder.UseSqlServer(
                @"Server=(localdb)\MSSQLLocalDB;Database=ToodeAB;Trusted_Connection=True;");
         }
@@ -25,5 +27,14 @@ namespace Tooded_EFCore
             modelBuilder.Entity<Kategooria>().ToTable("Kategooriatabel");
             modelBuilder.Entity<Toode>().ToTable("Toodetabel");
         }
+        public ToodedContext()
+        {
+        }
+
+        public ToodedContext(DbContextOptions<ToodedContext> options)
+            : base(options)
+        {
+        }
     }
+
 }

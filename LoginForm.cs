@@ -78,17 +78,13 @@ public partial class LoginForm : Form
         try
         {
             using var db = new ToodedContext();
+            var kasutaja = new KasutajaTeenus(db).LogiSisse(
+                txtEmail.Text, txtParool.Text);
 
-            string email = txtEmail.Text.Trim();
-
-            var kasutaja = db.Kasutajad
-                .FirstOrDefault(k => k.Email == email);
-
-            if (kasutaja == null ||
-                !PasswordHelper.Verify(
-                    txtParool.Text, kasutaja.ParoolHash))
+            if (kasutaja == null)
             {
-                lblVeateade.Text = "Vale e-post või parool!";
+                lblVeateade.Text = "Vale e-post või parool.";
+                txtParool.Clear();
                 return;
             }
 

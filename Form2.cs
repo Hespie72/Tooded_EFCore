@@ -166,23 +166,21 @@ public partial class Form2 : Form
         hind = 0;
         kategooriaId = 0;
 
-        if (string.IsNullOrWhiteSpace(txtNimetus.Text))
+        if (!ToodeValidaator.OnKorrektneNimi(txtNimetus.Text))
         {
-            MessageBox.Show("Sisesta toote nimetus!");
+            MessageBox.Show("Sisesta toote nimetus.");
             return false;
         }
 
-        if (!int.TryParse(txtKogus.Text, out kogus) || kogus < -1)
+        if (!ToodeValidaator.LoeKogus(txtKogus.Text, out kogus))
         {
-            MessageBox.Show(
-                "Sisesta korrektne mittenegatiivne kogus!");
+            MessageBox.Show("Kogus peab olema täisarv (0 või rohkem).");
             return false;
         }
 
-        if (!decimal.TryParse(txtHind.Text, NumberStyles.Number, CultureInfo.CurrentCulture, out hind) || hind < 0m || hind > 100000000m)
+        if (!ToodeValidaator.LoeHind(txtHind.Text, out hind) || hind > 100000000m)
         {
-            MessageBox.Show(
-                "Sisesta korrektne hind vahemikus 0 kuni 100000000!");
+            MessageBox.Show("Sisesta korrektne hind vahemikus 0 kuni 100000000!");
             return false;
         }
 

@@ -2,8 +2,6 @@
 using PdfSharpCore.Drawing;
 using PdfSharpCore.Pdf;
 using System.Diagnostics;
-using System.Net;
-using System.Net.Mail;
 using System.Text;
 
 namespace Tooded_EFCore;
@@ -17,8 +15,8 @@ public partial class ArveForm : Form
         Environment.GetEnvironmentVariable(
             "TOODED_GMAIL_APP_PASSWORD") ?? "";
 
-    private static readonly List<OstukorviRida> ostukorv = new();
-    private static long korviVersioon;
+    private static IReadOnlyList<OstukorviRida> ostukorv => Ostukorv.Ridad;
+    private static long korviVersioon => Ostukorv.Versioon;
 
     private string? viimanePdf;
     private long pdfVersioon = -1;
@@ -110,12 +108,7 @@ public partial class ArveForm : Form
                 }
             }
 
-            if (uusKogus <= 0)
-                ostukorv.RemoveAt(indeks);
-            else
-                rida.Kogus = (int)uusKogus;
-
-            korviVersioon++;
+            Ostukorv.SeaKogus(indeks, (int)uusKogus);
             UuendaKorv();
 
             if (ostukorv.Count > 0)
@@ -126,11 +119,7 @@ public partial class ArveForm : Form
         });
     }
 
-    public static void TuhjendaKorv()
-    {
-        ostukorv.Clear();
-        korviVersioon++;
-    }
+    public static void TuhjendaKorv() => Ostukorv.Tyhjenda();
 
     private static void Teosta(Action tegevus)
     {
@@ -179,8 +168,7 @@ public partial class ArveForm : Form
         if (listOstukorv.SelectedIndex < 0)
             return;
 
-        ostukorv.RemoveAt(listOstukorv.SelectedIndex);
-        korviVersioon++;
+        Ostukorv.SeaKogus(listOstukorv.SelectedIndex, 0);
         UuendaKorv();
     }
 
@@ -191,8 +179,7 @@ public partial class ArveForm : Form
         foreach (var rida in ostukorv)
             listOstukorv.Items.Add(rida);
 
-        lblKokku.Text =
-            $"Kokku: {ostukorv.Sum(r => r.Summa):0.00} €";
+        lblKokku.Text = $"Kokku: {Ostukorv.Kokku:0.00} €";
 
         if (pdfVersioon != korviVersioon)
             viimanePdf = null;
@@ -334,7 +321,7 @@ public partial class ArveForm : Form
                 UusLeht();
 
             joonis!.DrawString(
-                $"Kokku: {ostukorv.Sum(r => r.Summa):0.00} €",
+                $"Kokku: {Ostukorv.Kokku:0.00} €",
                 new XFont("Verdana", 14),
                 XBrushes.Black,
                 new XRect(35, y + 15, laius - 70, 25),
@@ -382,7 +369,6 @@ public partial class ArveForm : Form
 
         try
         {
-            var aadress = new MailAddress(saaja.Trim());
             saatmine = true;
 
             foreach (var nupp in new[]
@@ -394,29 +380,19 @@ public partial class ArveForm : Form
                 nupp.Enabled = false;
             }
 
-            using var kiri = new MailMessage
+            string pdfFail = viimanePdf!;
+            var teenus = new ArveTeenus(new GmailSaatja(SaatjaEmail, parool));
+
+            string? saatmisviga = await Task.Run(
+                () => teenus.SaadaArve(saaja, pdfFail));
+
+            if (saatmisviga != null)
             {
-                From = new MailAddress(SaatjaEmail),
-                Subject = "Arve",
-                Body = "Tere!\n\nArve on lisatud manusena."
-            };
+                MessageBox.Show(saatmisviga);
+                return;
+            }
 
-            kiri.To.Add(aadress);
-            kiri.Attachments.Add(new Attachment(viimanePdf!));
-
-            using var smtp = new SmtpClient("smtp.gmail.com", 587)
-            {
-                UseDefaultCredentials = false,
-                Credentials = new NetworkCredential(
-                    SaatjaEmail, parool),
-                EnableSsl = true
-            };
-
-            using var katkestus = new CancellationTokenSource(
-                TimeSpan.FromSeconds(60));
-
-            await smtp.SendMailAsync(kiri, katkestus.Token);
-
+            UuendaKorv();
             MessageBox.Show("Arve on saadetud!", "E-post");
         }
         catch (Exception viga)
@@ -457,6 +433,7 @@ public partial class ArveForm : Form
             throw new InvalidOperationException(
                 "Toote hind on vigane.");
         }
+
         var rida = ostukorv.FirstOrDefault(
             r => r.Toode.Id == tooteId);
 
@@ -470,20 +447,6 @@ public partial class ArveForm : Form
                 $"Korvis on juba {rida?.Kogus ?? 0} tk.");
         }
 
-        if (rida == null)
-        {
-            ostukorv.Add(new OstukorviRida
-            {
-                Toode = toode,
-                Kogus = 1
-            });
-        }
-        else
-        {
-            rida.Toode = toode;
-            rida.Kogus = (int)uusKogus;
-        }
-
-        korviVersioon++;
+        Ostukorv.Lisa(toode, 1);
     }
 }
