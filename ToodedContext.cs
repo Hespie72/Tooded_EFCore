@@ -26,6 +26,26 @@ namespace Tooded_EFCore
         {
             modelBuilder.Entity<Kategooria>().ToTable("Kategooriatabel");
             modelBuilder.Entity<Toode>().ToTable("Toodetabel");
+            modelBuilder.Entity<Kasutaja>().HasIndex(k => k.Email).IsUnique();
+            modelBuilder.Entity<Kategooria>().HasData(
+                new Kategooria
+                {
+                    Id = 1,
+                    Kategooria_nimetus = "Joogid",
+                    Kirjeldus = "Joogid"
+                },
+                new Kategooria
+                {
+                    Id = 2,
+                    Kategooria_nimetus = "Pagaritooted",
+                    Kirjeldus = "Pagaritooted"
+                },
+                new Kategooria
+                {
+                    Id = 3,
+                    Kategooria_nimetus = "Piimatooted",
+                    Kirjeldus = "Piimatooted"
+                });
         }
         public ToodedContext()
         {
@@ -35,6 +55,7 @@ namespace Tooded_EFCore
             : base(options)
         {
         }
+
     }
 
 }
